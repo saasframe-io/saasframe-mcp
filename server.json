@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.saasframe/saasframe",
   "title": "SaaSFrame",
-  "description": "Real SaaS UI references for agents: 6,000+ website pages, product screens, flows and sections.",
-  "version": "1.0.1",
+  "description": "Real SaaS UI references for agents: 8,000+ pages, screens, flows and sections. Free to try.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.saasframe.io/mcp",
   "remotes": [
     {

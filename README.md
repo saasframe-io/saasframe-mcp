@@ -5,25 +5,55 @@ Real SaaS UI references for AI agents. Connect [SaaSFrame](https://www.saasframe
 - **Endpoint:** `https://www.saasframe.io/api/mcp/pro`
 - **Transport:** streamable HTTP
 - **Auth:** OAuth 2.1 (dynamic client registration, PKCE). Your browser opens to sign in to SaaSFrame on first use.
-- **Access:** read-only. Free accounts get 3 results per search and full references for free screens; [SaaSFrame Pro](https://www.saasframe.io/pricing) unlocks the whole library.
+- **Access:** free to try with a SaaSFrame account: 20 calls a day, the first 3 results of each search and 5 full screen references a day. [SaaSFrame Pro](https://www.saasframe.io/pricing) unlocks every result and 300 calls a day. Read-only, except `save_to_collection`, which writes to your own SaaSFrame collections.
 - **Docs and install guide:** https://www.saasframe.io/mcp
 
 This repository holds the server metadata and install instructions. The server itself is hosted by SaaSFrame; there is nothing to run locally.
 
 ## What's in the library
 
-6,000+ screens from real SaaS products, each tagged by category (sign-up flow, pricing page, dashboard…) and UX pattern (social login, empty state, magic link…), with user flows captured step by step and isolated website sections such as heroes, pricing tables and testimonials.
+8,000+ screens from 380+ real SaaS products, with 600+ user flows and 2,200+ website sections, each tagged by category (sign-up flow, pricing page, dashboard…) and UX pattern (social login, empty state, magic link…), with user flows captured step by step and isolated website sections such as heroes, pricing tables and testimonials.
 
 ## Tools
 
+20 tools, in five groups.
+
+**Find references**
+
 | Tool | What it does |
 |---|---|
-| `search_screens` | Search screens by the words inside the screenshots and their names, filtered by type (website or product), category, pattern, SaaS or theme |
-| `get_screen` | Everything needed to recreate a screen: the screenshot, its visual design context, design tokens measured on the live page, its structure and text |
-| `search_sections` | Isolated website sections (hero, pricing table, testimonials…) by pattern or SaaS |
+| `design_guide` | Start here: the method for a screen type (pricing page, dashboard, settings, onboarding…), benchmarks measured on real SaaS pages, and the searches to run next |
+| `search_screens` | Search website pages and product screens by meaning and by the words inside the screenshots, filtered by type, category, UX pattern, SaaS or theme |
+| `search_sections` | Isolated website sections (heroes, pricing tables, testimonials, footers…) by pattern, SaaS or description |
 | `search_flows` | Multi-screen journeys (sign-up, onboarding, upgrade…), step by step |
-| `get_saas` | A SaaS's overall style (visual context, design notes, tokens, CSS variables) and its screens |
-| `list_categories`, `list_patterns` | The taxonomies, with screen counts |
+| `list_categories`, `list_patterns` | The taxonomies, with counts |
+
+**Read a reference**
+
+| Tool | What it does |
+|---|---|
+| `get_screen` | One screen: brief by default; in full, the screenshot, its visual design context, design tokens measured on the live page (also as CSS or Tailwind), its structure and text |
+| `get_screens` | Compare 2 to 6 candidate screens in one call |
+| `get_section` | One website section with the style of the page it comes from |
+| `get_saas` | A SaaS's overall style (visual context, design notes, tokens) and its screens |
+| `show_references` | Show the user the 2 to 5 references you kept, with why |
+
+**Export**
+
+| Tool | What it does |
+|---|---|
+| `remix` | A library screen or section as captured: code, Figma layers, a Webflow paste or a Framer component, for exploration and study |
+| `inspect_url` | Any public website, read section by section, with its DESIGN.md |
+| `export_section` | One section of a public website as code (with breakpoints), Figma SVG, a Framer component, a Webflow paste or design tokens |
+
+**Your SaaSFrame account**
+
+| Tool | What it does |
+|---|---|
+| `list_collections`, `get_collection` | Your collections of screens and captured pages, with their shared style |
+| `save_to_collection` | Save a page to one of your collections |
+| `get_clip` | One page you captured from any website |
+| `list_inspector_exports`, `get_inspector_export` | Sections and pages you sent from SaaSFrame for Chrome |
 
 In clients that support MCP Apps, results show as a visual view: thumbnails, the screenshot with its measured colors, fonts and radii, and flows step by step.
 
