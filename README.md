@@ -5,14 +5,14 @@ Real SaaS UI references for AI agents. Connect [SaaSFrame](https://www.saasframe
 - **Endpoint:** `https://www.saasframe.io/api/mcp/pro`
 - **Transport:** streamable HTTP
 - **Auth:** OAuth 2.1 (dynamic client registration, PKCE). Your browser opens to sign in to SaaSFrame on first use.
-- **Access:** free to try with a SaaSFrame account: 20 calls a day, the first 3 results of each search and 5 full screen references a day. [SaaSFrame Pro](https://www.saasframe.io/pricing) unlocks every result and 300 calls a day. Read-only, except `save_to_collection`, which writes to your own SaaSFrame collections.
+- **Access:** free to try with a SaaSFrame account: your first 30 calls, then 10 calls and 3 full screen references a day. [SaaSFrame Pro](https://www.saasframe.io/pricing) raises it to 300 calls a day. Read-only, except `save_to_collection`, which writes to your own SaaSFrame collections.
 - **Docs and install guide:** https://www.saasframe.io/mcp
 
 This repository holds the server metadata and install instructions. The server itself is hosted by SaaSFrame; there is nothing to run locally.
 
 ## What's in the library
 
-8,000+ screens from 380+ real SaaS products, with 600+ user flows and 2,200+ website sections, each tagged by category (sign-up flow, pricing page, dashboard…) and UX pattern (social login, empty state, magic link…), with user flows captured step by step and isolated website sections such as heroes, pricing tables and testimonials.
+9,000+ screens from 400+ real SaaS products, with 650+ user flows and 2,300+ website sections, each tagged by category (sign-up flow, pricing page, dashboard…) and UX pattern (social login, empty state, magic link…), with user flows captured step by step and isolated website sections such as heroes, pricing tables and testimonials.
 
 ## Tools
 
